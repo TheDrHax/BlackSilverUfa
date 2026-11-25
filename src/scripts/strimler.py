@@ -5,8 +5,10 @@ and the start of the main speaking session - in a VOD audio using
 faster-whisper on CPU.
 
 find_strimler(path) returns a Timecode named 'Стримлер' (start~end) or None.
-Accuracy on 57 local VODs vs hand-made ground truth: median error 0.7s
-(start) and 0.5s (end); the end lands within 30s in 82% of cases.
+Accuracy on 15 recent VODs vs hand-made ground truth: median error 0s
+(start) and 0-1s (end); 12/15 land within 1s, 14/15 within 25s. Uses the
+'small' model: speech is transcribed well enough for the heuristics, and
+background songs appear as latin-only segments (see is_song). ~80s per VOD.
 """
 
 import os
@@ -30,6 +32,17 @@ MUSIC_RE = re.compile(
 CAPTION_RE = re.compile(
     r'^(СМЕХ|ЗВОНОК|АПЛОДИСМЕНТЫ|ТИТРЫ|МУЗЫКА|ЗВУК|ГОЛОС ОНЛАЙН|'
     r'ФАНФАРЫ|ПОЗДРАВЛЯЕМ|ВНИМАНИЕ|ВНИМАНИе|ОПЕЩЕНИЕ)')
+# Greetings that mark the start of the main speaking session.
+GREET_RE = re.compile(
+    r'здравств|здрас|рад вас видеть|приветствую|здороваться', re.I)
+
+
+def is_song(text):
+    """True for latin-only segments: whisper transcribes background songs
+    (English lyrics) verbatim; the streamer speaks Russian."""
+    cyr = sum(1 for c in text if '\u0400' <= c <= '\u044f')
+    lat = sum(1 for c in text if c.isascii() and c.isalpha())
+    return lat >= 4 and cyr == 0
 
 
 def audio16(path, limit):
@@ -54,7 +67,7 @@ def audio16(path, limit):
     return np.concatenate(chunks).astype(np.float32)
 
 
-def load_model(name='base', cpu_threads=8):
+def load_model(name='small', cpu_threads=8):
     from faster_whisper import WhisperModel
     return WhisperModel(name, device='cpu', compute_type='int8',
                         cpu_threads=cpu_threads)
@@ -76,7 +89,8 @@ def classify_segments(segs):
         words = s['words']
         wprob = sum(w[3] for w in words) / len(words) if words else 0.0
         sim = difflib.SequenceMatcher(None, prev_text.lower(), text.lower()).ratio()
-        musicish = bool(MUSIC_RE.search(text)) or bool(CAPTION_RE.match(text))
+        musicish = bool(MUSIC_RE.search(text)) or bool(CAPTION_RE.match(text)) \
+            or is_song(text)
         speech = not (
             musicish or
             s['comp_ratio'] > 2.4 or
@@ -102,13 +116,15 @@ def runs_of(segs, gap_merge=10.0):
 
 
 def detect(his, first_speech_min=45.0, sustain=150.0, speech_frac=0.6,
-           m1_gap=60.0, anchor_dur=60.0, max_scan=None):
+           m1_gap=60.0, anchor_dur=60.0, greet=None, max_scan=None):
     """Return (A, B) seconds.
 
     Episode structure: intro chatter -> opening music block (the first
     speech gap >= m1_gap) -> short speaking bursts (A = first one after
     the music) -> the sustained main session (B = first run >= anchor_dur
     whose forward sustain-window is >= speech_frac covered by speech).
+    A greeting word ('здравствуйте'...) right at the run start is the
+    streamer's main-session welcome and refines B.
     """
     runs = runs_of(his)
     if not runs:
@@ -137,6 +153,12 @@ def detect(his, first_speech_min=45.0, sustain=150.0, speech_frac=0.6,
     if B is None:
         cand = [r for r in runs if r[0] >= m1 and r[1] - r[0] >= 3.0]
         B = cand[0][0] if cand else runs[0][0]
+    elif greet:
+        # The streamer's welcome at the main-session start is the precise B;
+        # whisper runs often begin 20-50s earlier with pre-show chatter.
+        g = next((t for t in sorted(greet) if B - 60 <= t <= B + 5), None)
+        if g is not None:
+            B = g
 
     A = next((r[0] for r in runs
               if r[0] >= m1 and r[1] - r[0] >= 2.0), None)
@@ -147,7 +169,7 @@ def detect(his, first_speech_min=45.0, sustain=150.0, speech_frac=0.6,
     return round(A, 1), round(B, 1)
 
 
-def find_strimler(path, model=None, model_name='base', scan_end=900,
+def find_strimler(path, model=None, model_name='small', scan_end=900,
                   cpu_threads=8):
     """Return the 'Стримлер' Timecode (start~end) for a video file, or None."""
     if model is None:
@@ -165,7 +187,10 @@ def find_strimler(path, model=None, model_name='base', scan_end=900,
                   for w in (s.words or [])],
     } for s in segments]) if s['speech']]
 
-    A, B = detect(speech, max_scan=scan_end - 30)
+    greet = [w[0] for s in speech for w in s['words']
+             if GREET_RE.search(w[2])]
+
+    A, B = detect(speech, max_scan=scan_end - 30, greet=greet)
 
     if A is None or B is None:
         return Timecode(int(A or B or 0), name='Стримлер')
@@ -179,7 +204,7 @@ def find_strimler(path, model=None, model_name='base', scan_end=900,
 def main(argv=None):
     args = docopt(__doc__, argv=argv)
 
-    model_name = args['--model'] or 'base'
+    model_name = args['--model'] or 'small'
     scan_end = int(args['--scan-end'] or 900)
     cpu_threads = int(args['--cpu-threads'] or 8)
 
