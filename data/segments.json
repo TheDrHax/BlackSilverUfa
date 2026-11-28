@@ -2827,7 +2827,7 @@
   },
   "290213414.1": {
     "youtube": "Yn7DL6xbNVE", "abs_start": 6988, "abs_end": 9441, "duration": 2453, "chat_messages": 3077, "chat_users": 772,
-    "name": "True Fear: Forsaken Souls Part 1 - Первый взгляд",
+    "name": "True Fear: Forsaken Souls - Part 1 - Первый взгляд",
     "date": "2018-07-28",
     "games": ["true-fear-fs1"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2018/master/v290213414.ass"
@@ -17230,7 +17230,7 @@
   },
   "2529979157": {
     "youtube": "A--WHlpohAg", "vk": "-28387068_456250859", "abs_start": 0, "abs_end": 18186, "duration": 18186, "chat_messages": 15765, "chat_users": 1705,
-    "name": "True Fear: Forsaken Souls Part 1 #1",
+    "name": "True Fear: Forsaken Souls - Part 1 #1",
     "date": "2025-08-03",
     "games": ["true-fear-fs1"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2025/master/v2529979157.ass"
@@ -17309,7 +17309,7 @@
   },
   "2541580117": {
     "youtube": "xSXP77zSW6c", "vk": "-28387068_456250875", "abs_start": 0, "abs_end": 13458, "duration": 13458, "chat_messages": 8453, "chat_users": 1121,
-    "name": "True Fear: Forsaken Souls Part 1 #2",
+    "name": "True Fear: Forsaken Souls - Part 1 #2",
     "date": "2025-08-16",
     "games": ["true-fear-fs1"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2025/master/v2541580117.ass"
@@ -19442,7 +19442,6 @@
     "youtube": "tgqcJPiUxrU", "vk": "-28387068_456251268", "abs_start": 0, "abs_end": 30051, "duration": 30051, "chat_messages": 18987, "chat_users": 1803,
     "name": "Silent Hill: Townfall #2",
     "date": "2026-09-22",
-    "torrent": "https://bsufiles.drhx.ru/streams/2880921823.torrent",
     "games": ["sh-townfall"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2880921823.ass"
   },
@@ -19580,10 +19579,10 @@
   },
   "2903187604": {
     "youtube": "XdvlozCX5D0", "vk": "-28387068_456251288", "abs_start": 0, "abs_end": 17385, "duration": 17385, "chat_messages": 14712, "chat_users": 1715,
-    "name": "True Fear: Forsaken Souls - Part 2",
+    "name": "True Fear: Forsaken Souls - Part 2 #1",
     "date": "2026-10-17",
     "torrent": "https://bsufiles.drhx.ru/streams/2903187604.torrent",
-    "games": ["first-2026"],
+    "games": ["true-fear-fs2"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2903187604+0.ass"
   },
   "2904151512": {
@@ -19797,5 +19796,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2942122921.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2942122921+0.ass"
+  },
+  "2943218930": {
+    "abs_start": 0, "abs_end": 17958, "duration": 17958, "chat_messages": 10645, "chat_users": 1331,
+    "name": "True Fear: Forsaken Souls - Part 2 #2",
+    "date": "2026-11-28",
+    "direct": "https://bsufiles.drhx.ru/streams/2943218930.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2943218930.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2943218930.torrent",
+    "games": ["true-fear-fs2"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2943218930.ass"
   }
 }

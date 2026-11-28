@@ -9667,9 +9667,6 @@
         { "name": "Thank You Bus Driver", "start": 3846 },
         { "name": "Warhammer 40,000: Boltgun 2", "start": 6008 }
       ] },
-      { "segment": "2903187604", "subrefs": [
-        { "name": "True Fear: Forsaken Souls - Part 2", "start": 1898 }
-      ] },
       { "segment": "2910395040", "subrefs": [
         { "name": "Hey, Don't Look at Me (демо)", "start": 8701 },
         { "name": "Incident Reports: Millers Residence (демо)", "start": 15329 },
@@ -20389,7 +20386,7 @@
     ]
   },
   {
-    "name": "True Fear: Forsaken Souls Part 1",
+    "name": "True Fear: Forsaken Souls - Part 1",
     "category": "finished",
     "id": "true-fear-fs1",
     "streams": [
@@ -22508,6 +22505,19 @@
       ] },
       { "segment": "2942122921", "subrefs": [
         { "name": "9", "start": 837 }
+      ] }
+    ]
+  },
+  {
+    "name": "True Fear: Forsaken Souls - Part 2",
+    "category": "ongoing",
+    "id": "true-fear-fs2",
+    "streams": [
+      { "segment": "2903187604", "subrefs": [
+        { "name": "1", "start": 1898 }
+      ] },
+      { "segment": "2943218930", "subrefs": [
+        { "name": "2", "start": 2926 }
       ] }
     ]
   }
