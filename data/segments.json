@@ -19464,7 +19464,6 @@
     "youtube": "-xs7-J543BA", "vk": "-28387068_456251271", "abs_start": 0, "abs_end": 18794, "duration": 18794, "chat_messages": 15477, "chat_users": 1648,
     "name": "Вечер Всратых Хорроров (ВВХ) 2026 #41 / The Expansion / Karjala / Terrible Lizards (демо) / Traffic Stop Anomaly / Yellowcreek Stories: The Cabin Watcher / The Old House - Демо",
     "date": "2026-09-27",
-    "torrent": "https://bsufiles.drhx.ru/streams/2885449305.torrent",
     "games": ["horrors-2026", "first-2026", "single-2026", "old-house"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2885449305.ass"
   },
@@ -19472,7 +19471,6 @@
     "youtube": "z-J6LbX5Ag4", "vk": "-28387068_456251272", "abs_start": 0, "abs_end": 17138, "duration": 17138, "chat_messages": 9447, "chat_users": 1249,
     "name": "The Old House - Прохождение / Crime Podcast: 1976 / Rehaunted - Релиз / Don't Pick Up (демо)",
     "date": "2026-09-28",
-    "torrent": "https://bsufiles.drhx.ru/streams/2886317549.torrent",
     "games": ["old-house", "single-2026", "rehaunted"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2886317549.ass"
   },
@@ -19480,7 +19478,6 @@
     "youtube": "RolLiOw-zL8", "vk": "-28387068_456251273", "abs_start": 0, "abs_end": 22129, "duration": 22129, "chat_messages": 20159, "chat_users": 2783,
     "name": "The Witcher 3: Wild Hunt Remastered",
     "date": "2026-09-29",
-    "torrent": "https://bsufiles.drhx.ru/streams/2887102003.torrent",
     "games": ["first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2887102003.ass"
   },
@@ -19814,5 +19811,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2944266912.torrent",
     "games": ["horrors-2026", "first-2026", "single-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2944266912+0.ass"
+  },
+  "2945139117": {
+    "abs_start": 0, "abs_end": 28038, "duration": 28038, "chat_messages": 17470, "chat_users": 1546,
+    "name": "Grand Theft Auto VI #10",
+    "date": "2026-11-30",
+    "direct": "https://bsufiles.drhx.ru/streams/2945139117.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2945139117.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2945139117.torrent",
+    "games": ["gta-6"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2945139117.ass"
   }
 }
