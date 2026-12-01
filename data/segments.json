@@ -19492,7 +19492,6 @@
     "youtube": "gcMv7lP5VKE", "vk": "-28387068_456251277", "abs_start": 0, "abs_end": 21799, "duration": 21799, "chat_messages": 9866, "chat_users": 1350,
     "name": "End of Abyss / Ace Combat 8: Wings Of Theve",
     "date": "2026-10-03",
-    "torrent": "https://bsufiles.drhx.ru/streams/2890670943.torrent",
     "games": ["first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2890670943.ass"
   },
@@ -19500,7 +19499,6 @@
     "youtube": "436-VTU4Ah4", "vk": "-28387068_456251278", "abs_start": 0, "abs_end": 18392, "duration": 18392, "chat_messages": 14291, "chat_users": 1731,
     "name": "Вечер Всратых Хорроров (ВВХ) 2026 #42 / Entry 13 / Deadpact #1 / It's Not My Horse / Late Pizza Delivery / Midnight News Report / Shockface",
     "date": "2026-10-04",
-    "torrent": "https://bsufiles.drhx.ru/streams/2891673921.torrent",
     "games": ["horrors-2026", "single-2026", "deadpact", "first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2891673921.ass"
   },
@@ -19814,5 +19812,36 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2945139117.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2945139117.ass"
+  },
+  "2946042196": {
+    "abs_start": 0, "abs_end": 11941, "duration": 11941, "chat_messages": 7784, "chat_users": 934,
+    "name": "",
+    "date": "2026-12-01",
+    "direct": "https://bsufiles.drhx.ru/streams/2946042196.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2946042196.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2946042196.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2946042196.ass"
+  },
+  "2946138480": {
+    "abs_start": 0, "abs_end": 13683, "duration": 13683, "chat_messages": 9541, "chat_users": 937,
+    "name": "",
+    "date": "2026-12-01",
+    "direct": "https://bsufiles.drhx.ru/streams/2946138480.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2946138480.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2946138480.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2946138480.ass"
+  },
+  "2946042196,2946138480": {
+    "abs_start": 0, "abs_end": 25531, "duration": 25531, "chat_messages": 17389, "chat_users": 1459,
+    "name": "Grand Theft Auto VI #11",
+    "date": "2026-12-01",
+    "direct": "https://bsufiles.drhx.ru/streams/2946042196,2946138480.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2946042196,2946138480.mp4/master.m3u8",
+    "offsets": ["0:00", "3:17:28+2"],
+    "torrent": "https://bsufiles.drhx.ru/streams/2946042196,2946138480.torrent",
+    "games": ["gta-6"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2946042196,2946138480+0.ass"
   }
 }

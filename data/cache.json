@@ -7375,6 +7375,18 @@
     17470,
     1546
   ],
+  "chat-stats-2946042196,2946138480-0:00-7:05:31": [
+    17389,
+    1459
+  ],
+  "chat-stats-2946042196-0:00-3:19:01": [
+    7784,
+    934
+  ],
+  "chat-stats-2946138480-0:00-3:48:03": [
+    9541,
+    937
+  ],
   "chat-stats-294641160-0:00-5:05:28": [
     10300,
     1508
@@ -12268,6 +12280,8 @@
   "date-2943218930": 1795870644.0,
   "date-2944266912": 1795957025.0,
   "date-2945139117": 1796032806.0,
+  "date-2946042196": 1796118994.0,
+  "date-2946138480": 1796131864.0,
   "date-294641160": 1533754809,
   "date-295485781": 1533927959,
   "date-295925948": 1534013645,
@@ -13006,6 +13020,12 @@
   "duration-direct-https://bsufiles.drhx.ru/streams/2940230131.mp4--hash": "25368905182",
   "duration-direct-https://bsufiles.drhx.ru/streams/2945139117.mp4": 28038,
   "duration-direct-https://bsufiles.drhx.ru/streams/2945139117.mp4--hash": "26851083401",
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946042196,2946138480.mp4": 25531,
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946042196,2946138480.mp4--hash": "24455254427",
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946042196.mp4": 11941,
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946042196.mp4--hash": "11388930701",
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946138480.mp4": 13683,
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946138480.mp4--hash": "13108233962",
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4": 16548,
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4--hash": "8859662541",
   "duration-direct-https://bsufiles.drhx.ru/streams/503413959.mp4": 18857,
@@ -14907,6 +14927,8 @@
   "duration-twitch-2943218930": 17964,
   "duration-twitch-2944266912": 18998,
   "duration-twitch-2945139117": 28046,
+  "duration-twitch-2946042196": 12001,
+  "duration-twitch-2946138480": 13713,
   "duration-twitch-294641160": 18343,
   "duration-twitch-295485781": 17725,
   "duration-twitch-295925948": 18044,
@@ -18468,6 +18490,7 @@
   "generated-subtitles-2940230131": "2bd7568eb4c1b77052e6da3bb01f40ee",
   "generated-subtitles-2942122921": "9bf740a7e0fcafe296f8be7d5ade6fe1",
   "generated-subtitles-2944266912": "045910a8dca47621792f36a86415d0d2",
+  "generated-subtitles-2946042196,2946138480": "03b54a666182753885c7f78afd0bd7cf",
   "generated-subtitles-399850727": "b0807129f6d3ee1fadb3ca45e53e2a52",
   "generated-subtitles-442647463": "d170208c5fe3e233c0ee509a20a219cb",
   "generated-subtitles-495362547,495449259": "cdbc880c8934a89f782a2014ebb45e0a",
@@ -20222,6 +20245,8 @@
   "messages-2943218930": 11274,
   "messages-2944266912": 15922,
   "messages-2945139117": 18189,
+  "messages-2946042196": 8136,
+  "messages-2946138480": 9794,
   "messages-294641160": 11199,
   "messages-295485781": 13906,
   "messages-295925948": 14021,
