@@ -7391,6 +7391,10 @@
     10300,
     1508
   ],
+  "chat-stats-2946976756-0:00-7:49:35": [
+    15313,
+    1351
+  ],
   "chat-stats-295485781-0:00-4:55:06": [
     13050,
     1758
@@ -12283,6 +12287,7 @@
   "date-2946042196": 1796118994.0,
   "date-2946138480": 1796131864.0,
   "date-294641160": 1533754809,
+  "date-2946976756": 1796207108.0,
   "date-295485781": 1533927959,
   "date-295925948": 1534013645,
   "date-296361246": 1534097062,
@@ -13024,6 +13029,8 @@
   "duration-direct-https://bsufiles.drhx.ru/streams/2946042196.mp4--hash": "11388930701",
   "duration-direct-https://bsufiles.drhx.ru/streams/2946138480.mp4": 13683,
   "duration-direct-https://bsufiles.drhx.ru/streams/2946138480.mp4--hash": "13108233962",
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946976756.mp4": 28175,
+  "duration-direct-https://bsufiles.drhx.ru/streams/2946976756.mp4--hash": "27074751133",
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4": 16548,
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4--hash": "8859662541",
   "duration-direct-https://bsufiles.drhx.ru/streams/503413959.mp4": 18857,
@@ -14928,6 +14935,7 @@
   "duration-twitch-2946042196": 12001,
   "duration-twitch-2946138480": 13713,
   "duration-twitch-294641160": 18343,
+  "duration-twitch-2946976756": 28192,
   "duration-twitch-295485781": 17725,
   "duration-twitch-295925948": 18044,
   "duration-twitch-296361246": 13522,
@@ -18490,6 +18498,7 @@
   "generated-subtitles-2942122921": "9bf740a7e0fcafe296f8be7d5ade6fe1",
   "generated-subtitles-2944266912": "045910a8dca47621792f36a86415d0d2",
   "generated-subtitles-2946042196,2946138480": "03b54a666182753885c7f78afd0bd7cf",
+  "generated-subtitles-2946976756": "c8fc29c4a97bdd191540beb47fe9399e",
   "generated-subtitles-399850727": "b0807129f6d3ee1fadb3ca45e53e2a52",
   "generated-subtitles-442647463": "d170208c5fe3e233c0ee509a20a219cb",
   "generated-subtitles-495362547,495449259": "cdbc880c8934a89f782a2014ebb45e0a",
@@ -20247,6 +20256,7 @@
   "messages-2946042196": 8136,
   "messages-2946138480": 9794,
   "messages-294641160": 11199,
+  "messages-2946976756": 15983,
   "messages-295485781": 13906,
   "messages-295925948": 14021,
   "messages-296361246": 14567,

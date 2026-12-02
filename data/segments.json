@@ -19506,7 +19506,6 @@
     "youtube": "hNzv0PLQK9I", "vk": "-28387068_456251279", "abs_start": 0, "abs_end": 19330, "duration": 19330, "chat_messages": 9663, "chat_users": 1388,
     "name": "Deadpact #2 / Ларёк на улице Ленина (Lenin Street Geek Shop) / Elta: Defy All Gods / Castlevania: Belmont's Curse - Демо / Tremen (демо) / RetroSpace",
     "date": "2026-10-05",
-    "torrent": "https://bsufiles.drhx.ru/streams/2892503691.torrent",
     "games": ["deadpact", "first-2026", "castlevania-bc"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2892503691.ass"
   },
@@ -19525,7 +19524,6 @@
     "youtube": "ZtBD4nRvyiQ", "vk": "-28387068_456251281", "abs_start": 0, "abs_end": 26238, "duration": 26238, "chat_messages": 16535, "chat_users": 1628,
     "name": "Clive Barker's Hellraiser: Revival #2",
     "date": "2026-10-09",
-    "torrent": "https://bsufiles.drhx.ru/streams/2895918794.torrent",
     "games": ["hellraiser-revival"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2895918794.ass"
   },
@@ -19533,7 +19531,6 @@
     "youtube": "l7RaKHr9k6g", "vk": "-28387068_456251282", "abs_start": 0, "abs_end": 18370, "duration": 18370, "chat_messages": 12707, "chat_users": 1669,
     "name": "P.T. / Silver Pines - Релиз",
     "date": "2026-10-10",
-    "torrent": "https://bsufiles.drhx.ru/streams/2896927553.torrent",
     "games": ["single-2026", "silver-pines"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2896927553.ass"
   },
@@ -19841,5 +19838,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2946042196,2946138480.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2946042196,2946138480+0.ass"
+  },
+  "2946976756": {
+    "abs_start": 0, "abs_end": 28175, "duration": 28175, "chat_messages": 15313, "chat_users": 1351,
+    "name": "Grand Theft Auto VI #12",
+    "date": "2026-12-02",
+    "direct": "https://bsufiles.drhx.ru/streams/2946976756.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2946976756.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2946976756.torrent",
+    "games": ["gta-6"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2946976756+0.ass"
   }
 }
