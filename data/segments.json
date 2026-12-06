@@ -19545,7 +19545,6 @@
     "youtube": "7_aJ5ZmRz4Q", "vk": "-28387068_456251285", "abs_start": 0, "abs_end": 25139, "duration": 25139, "chat_messages": 11261, "chat_users": 1571,
     "name": "Valor Mortis #1",
     "date": "2026-10-14",
-    "torrent": "https://bsufiles.drhx.ru/streams/2900446049.torrent",
     "games": ["valor-mortis"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2900446049.ass"
   },
@@ -19553,7 +19552,6 @@
     "youtube": "mpNVoPEjGDE", "vk": "-28387068_456251286", "abs_start": 0, "abs_end": 17991, "duration": 17991, "chat_messages": 10465, "chat_users": 1437,
     "name": "Thank You Bus Driver / Warhammer 40,000: Boltgun 2 / Castlevania: Belmont's Curse - Релиз",
     "date": "2026-10-15",
-    "torrent": "https://bsufiles.drhx.ru/streams/2901366775.torrent",
     "games": ["first-2026", "castlevania-bc"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2901366775+0.ass"
   },
@@ -19853,5 +19851,35 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2948782353.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2948782353+0.ass"
+  },
+  "2950991463": {
+    "abs_start": 0, "abs_end": 10203, "duration": 10203, "chat_messages": 10143, "chat_users": 1274,
+    "name": "",
+    "date": "2026-12-06",
+    "direct": "https://bsufiles.drhx.ru/streams/2950991463.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2950991463.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2950991463.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2950991463+0.ass"
+  },
+  "2951137650": {
+    "abs_start": 0, "abs_end": 9105, "duration": 9105, "chat_messages": 7878, "chat_users": 861,
+    "name": "",
+    "date": "2026-12-06",
+    "direct": "https://bsufiles.drhx.ru/streams/2951137650.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2951137650.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2951137650.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2951137650+0.ass"
+  },
+  "2950991463,2951137650": {
+    "abs_start": 0, "abs_end": 19215, "duration": 19215, "chat_messages": 18021, "chat_users": 1662,
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #49 / Liminoid / Alone at School: Christmas / Eight Legs, Seven Nights / Still With Me / Merry Nightmares",
+    "date": "2026-12-06",
+    "direct": "https://bsufiles.drhx.ru/streams/2950991463,2951137650.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2950991463,2951137650.mp4/master.m3u8",
+    "offsets": ["0:00", "2:48:22+10"],
+    "games": ["horrors-2026", "first-2026", "single-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2950991463,2951137650+0.ass"
   }
 }
