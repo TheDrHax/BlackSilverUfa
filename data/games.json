@@ -9688,6 +9688,12 @@
         { "name": "Liminoid", "start": 2365 },
         { "name": "Eight Legs, Seven Nights", "start": 9490 },
         { "name": "Merry Nightmares", "start": 16222 }
+      ] },
+      { "segment": "2952811753", "subrefs": [
+        { "name": "Quadrillion Carrots", "start": 1461 },
+        { "name": "Guns of Eschaton", "start": 8509 },
+        { "name": "Quadrillion Carrots (продолжение)", "start": 10632, "hidden": true },
+        { "name": "Guns of Eschaton (продолжение)", "start": 13920, "hidden": true }
       ] }
     ]
   },
