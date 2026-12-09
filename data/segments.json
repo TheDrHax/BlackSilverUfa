@@ -19566,7 +19566,6 @@
     "youtube": "XdvlozCX5D0", "vk": "-28387068_456251288", "abs_start": 0, "abs_end": 17385, "duration": 17385, "chat_messages": 14712, "chat_users": 1715,
     "name": "True Fear: Forsaken Souls - Part 2 #1",
     "date": "2026-10-17",
-    "torrent": "https://bsufiles.drhx.ru/streams/2903187604.torrent",
     "games": ["true-fear-fs2"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2903187604+0.ass"
   },
@@ -19574,7 +19573,6 @@
     "youtube": "sZhky3kpkP4", "vk": "-28387068_456251289", "abs_start": 0, "abs_end": 16163, "duration": 16163, "chat_messages": 15689, "chat_users": 1820,
     "name": "Вечер Всратых Хорроров (ВВХ) 2026 #44 / Playrooms #1 / Артур переезжает в Краснодар / What He Left / You Are Hamster / Den-Den: Tokyo Horror - Релиз / Pestilence - Релиз",
     "date": "2026-10-18",
-    "torrent": "https://bsufiles.drhx.ru/streams/2904151512.torrent",
     "games": ["horrors-2026", "playrooms", "single-2026", "den-den", "pestilence"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2904151512+0.ass"
   },
@@ -19582,7 +19580,6 @@
     "youtube": "vXf-L8ZY6eg", "vk": "-28387068_456251290", "abs_start": 0, "abs_end": 17205, "duration": 17205, "chat_messages": 6988, "chat_users": 1113,
     "name": "Valor Mortis #2",
     "date": "2026-10-19",
-    "torrent": "https://bsufiles.drhx.ru/streams/2904964741.torrent",
     "games": ["valor-mortis"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2904964741+0.ass"
   },
@@ -19882,10 +19879,41 @@
   },
   "2952811753": {
     "youtube": "iDHE8Sj3M14", "vk": "-28387068_456251329", "abs_start": 0, "abs_end": 23731, "duration": 23731, "chat_messages": 12840, "chat_users": 1521,
-    "name": "Quadrillion Carrots / Guns of Eschaton",
+    "name": "Quadrillion Carrots #1 / Guns of Eschaton",
     "date": "2026-12-08",
     "torrent": "https://bsufiles.drhx.ru/streams/2952811753.torrent",
-    "games": ["first-2026"],
+    "games": ["qcarrots", "first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2952811753+0.ass"
+  },
+  "2953728974": {
+    "abs_start": 0, "abs_end": 13126, "duration": 13126, "chat_messages": 8212, "chat_users": 1249,
+    "name": "",
+    "date": "2026-12-09",
+    "direct": "https://bsufiles.drhx.ru/streams/2953728974.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2953728974.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2953728974.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2953728974+0.ass"
+  },
+  "2953862293": {
+    "abs_start": 0, "abs_end": 7976, "duration": 7976, "chat_messages": 3582, "chat_users": 592,
+    "name": "",
+    "date": "2026-12-09",
+    "direct": "https://bsufiles.drhx.ru/streams/2953862293.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2953862293.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2953862293.torrent",
+    "games": [],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2953862293+0.ass"
+  },
+  "2953728974,2953862293": {
+    "abs_start": 0, "abs_end": 21086, "duration": 21086, "chat_messages": 11794, "chat_users": 1522,
+    "name": "Quadrillion Carrots #2 / Mik / Queen's Domain",
+    "date": "2026-12-09",
+    "direct": "https://bsufiles.drhx.ru/streams/2953728974,2953862293.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2953728974,2953862293.mp4/master.m3u8",
+    "offsets": ["0:00", "3:38:30+2"],
+    "torrent": "https://bsufiles.drhx.ru/streams/2953728974,2953862293.torrent",
+    "games": ["qcarrots", "first-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2953728974,2953862293+0.ass"
   }
 }

@@ -9690,10 +9690,13 @@
         { "name": "Merry Nightmares", "start": 16222 }
       ] },
       { "segment": "2952811753", "subrefs": [
-        { "name": "Quadrillion Carrots", "start": 1461 },
         { "name": "Guns of Eschaton", "start": 8509 },
         { "name": "Quadrillion Carrots (продолжение)", "start": 10632, "hidden": true },
         { "name": "Guns of Eschaton (продолжение)", "start": 13920, "hidden": true }
+      ] },
+      { "segment": "2953728974,2953862293", "subrefs": [
+        { "name": "Mik", "start": 10889 },
+        { "name": "Queen's Domain", "start": 14778 }
       ] }
     ]
   },
@@ -22560,6 +22563,19 @@
       ] },
       { "segment": "2943218930", "subrefs": [
         { "name": "2", "start": 2926 }
+      ] }
+    ]
+  },
+  {
+    "name": "Quadrillion Carrots",
+    "category": "ongoing",
+    "id": "qcarrots",
+    "streams": [
+      { "segment": "2952811753", "subrefs": [
+        { "name": "1", "start": 1461 }
+      ] },
+      { "segment": "2953728974,2953862293", "subrefs": [
+        { "name": "2", "start": 2774 }
       ] }
     ]
   }
