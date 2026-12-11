@@ -19594,7 +19594,6 @@
     "youtube": "Vc20Fr8H0GU", "vk": "-28387068_456251295", "abs_start": 0, "abs_end": 22801, "duration": 22801, "chat_messages": 17790, "chat_users": 1780,
     "name": "Pineview Drive: Rising Storm (демо) / Aspis (Аспис) #1",
     "date": "2026-10-24",
-    "torrent": "https://bsufiles.drhx.ru/streams/2909394350.torrent",
     "games": ["single-2026", "aspis"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2909394350+0.ass"
   },
@@ -19920,5 +19919,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2954609092.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2954609092+0.ass"
+  },
+  "2955551385": {
+    "abs_start": 0, "abs_end": 10986, "duration": 10986, "chat_messages": 12903, "chat_users": 1425,
+    "name": "The Game Awards #2026 (обзор)",
+    "date": "2026-12-11",
+    "direct": "https://bsufiles.drhx.ru/streams/2955551385.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2955551385.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2955551385.torrent",
+    "games": ["tga"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2955551385+0.ass"
   }
 }

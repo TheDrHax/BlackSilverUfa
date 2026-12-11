@@ -1,20 +1,20 @@
 {
   "counts": {
     "streams": {
-      "total": 2587,
-      "with_chats": 2441
+      "total": 2588,
+      "with_chats": 2442
     },
     "segments": {
-      "total": 2625,
+      "total": 2626,
       "official": 1816,
       "unofficial": 779,
-      "missing": 30
+      "missing": 31
     },
-    "messages": 38911230
+    "messages": 38924997
   },
   "durations": {
-    "streams": 50916756,
-    "segments": 49311117
+    "streams": 50927798,
+    "segments": 49322103
   },
   "content_id": {
     "streams": 379,
