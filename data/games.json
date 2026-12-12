@@ -22574,7 +22574,7 @@
   },
   {
     "name": "Quadrillion Carrots",
-    "category": "ongoing",
+    "category": "finished",
     "id": "qcarrots",
     "streams": [
       { "segment": "2952811753", "subrefs": [
@@ -22582,6 +22582,9 @@
       ] },
       { "segment": "2953728974,2953862293", "subrefs": [
         { "name": "2", "start": 2774 }
+      ] },
+      { "segment": "2956597588", "subrefs": [
+        { "name": "3", "start": 1199 }
       ] }
     ]
   }

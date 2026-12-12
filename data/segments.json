@@ -19601,7 +19601,6 @@
     "youtube": "HnVg3KXYuXg", "vk": "-28387068_456251296", "abs_start": 0, "abs_end": 18674, "duration": 18674, "chat_messages": 13846, "chat_users": 1643,
     "name": "Вечер Всратых Хорроров (ВВХ) 2026 #45 / Backrooms: Rogue 0 (демо) / The Oink: Prelude (демо) / Hey, Don't Look at Me (демо) / Plushy's Playground: Into the Slide (демо) / CH13: Rest Stop - Демо / Incident Reports: Millers Residence (демо) / Unlisted (демо) / Blighten",
     "date": "2026-10-25",
-    "torrent": "https://bsufiles.drhx.ru/streams/2910395040.torrent",
     "games": ["horrors-2026", "single-2026", "first-2026", "ch13"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2910395040.ass"
   },
@@ -19913,7 +19912,7 @@
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2953728974,2953862293+0.ass"
   },
   "2954609092": {
-    "youtube": "tpyA85F4oLE", "abs_start": 0, "abs_end": 27375, "duration": 27375, "chat_messages": 13534, "chat_users": 1293,
+    "youtube": "tpyA85F4oLE", "vk": "-28387068_456251331", "abs_start": 0, "abs_end": 27375, "duration": 27375, "chat_messages": 13534, "chat_users": 1293,
     "name": "Grand Theft Auto VI #14",
     "date": "2026-12-10",
     "torrent": "https://bsufiles.drhx.ru/streams/2954609092.torrent",
@@ -19921,7 +19920,7 @@
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2954609092+0.ass"
   },
   "2955551385": {
-    "abs_start": 0, "abs_end": 10986, "duration": 10986, "chat_messages": 12903, "chat_users": 1425,
+    "vk": "-28387068_456251332", "abs_start": 0, "abs_end": 10986, "duration": 10986, "chat_messages": 12903, "chat_users": 1425,
     "name": "The Game Awards #2026 (обзор)",
     "date": "2026-12-11",
     "direct": "https://bsufiles.drhx.ru/streams/2955551385.mp4",
@@ -19929,5 +19928,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2955551385.torrent",
     "games": ["tga"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2955551385+0.ass"
+  },
+  "2956597588": {
+    "abs_start": 0, "abs_end": 19173, "duration": 19173, "chat_messages": 8016, "chat_users": 1083,
+    "name": "Quadrillion Carrots #3",
+    "date": "2026-12-12",
+    "direct": "https://bsufiles.drhx.ru/streams/2956597588.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2956597588.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2956597588.torrent",
+    "games": ["qcarrots"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2956597588+0.ass"
   }
 }
