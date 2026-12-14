@@ -19605,22 +19605,16 @@
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2910395040.ass"
   },
   "2911196560": {
-    "abs_start": 0, "abs_end": 10871, "duration": 10871, "chat_messages": 3512, "chat_users": 706,
+    "abs_start": 0, "abs_end": 10933, "duration": 0, "chat_messages": 3561, "chat_users": 711,
     "name": "",
     "date": "2026-10-26",
-    "direct": "https://bsufiles.drhx.ru/streams/2911196560.mp4",
-    "hls": "https://bsufiles.drhx.ru/streams/2911196560.mp4/master.m3u8",
-    "torrent": "https://bsufiles.drhx.ru/streams/2911196560.torrent",
     "games": [],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2911196560.ass"
   },
   "2911276863": {
-    "abs_start": 0, "abs_end": 15421, "duration": 15421, "chat_messages": 9167, "chat_users": 1042,
+    "abs_start": 0, "abs_end": 15416, "duration": 0, "chat_messages": 9167, "chat_users": 1042,
     "name": "",
     "date": "2026-10-26",
-    "direct": "https://bsufiles.drhx.ru/streams/2911276863.mp4",
-    "hls": "https://bsufiles.drhx.ru/streams/2911276863.mp4/master.m3u8",
-    "torrent": "https://bsufiles.drhx.ru/streams/2911276863.torrent",
     "games": [],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2911276863.ass"
   },
@@ -19948,5 +19942,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2957553652.torrent",
     "games": ["horrors-2026", "single-2026", "first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2957553652+0.ass"
+  },
+  "2958451746": {
+    "abs_start": 0, "abs_end": 14511, "duration": 14511, "chat_messages": 8029, "chat_users": 1168,
+    "name": "The War of the Worlds: Siberia (демо) / Exodus (демо)",
+    "date": "2026-12-14",
+    "direct": "https://bsufiles.drhx.ru/streams/2958451746.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2958451746.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2958451746.torrent",
+    "games": ["single-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2958451746.ass"
   }
 }

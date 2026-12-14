@@ -7243,11 +7243,11 @@
     12728,
     1442
   ],
-  "chat-stats-2911196560-0:00-3:01:11": [
-    3512,
-    706
+  "chat-stats-2911196560-0:00-3:02:13": [
+    3561,
+    711
   ],
-  "chat-stats-2911276863-0:00-4:17:01": [
+  "chat-stats-2911276863-0:00-4:16:56": [
     9167,
     1042
   ],
@@ -7446,6 +7446,10 @@
   "chat-stats-2957553652-0:00-5:04:53": [
     14515,
     1576
+  ],
+  "chat-stats-2958451746-0:00-4:01:51": [
+    8029,
+    1168
   ],
   "chat-stats-295925948--0:04-4:59:54": [
     13464,
@@ -12347,6 +12351,7 @@
   "date-2955551385": 1796990241.0,
   "date-2956597588": 1797082168.0,
   "date-2957553652": 1797162879.0,
+  "date-2958451746": 1797244026.0,
   "date-295925948": 1534013645,
   "date-296361246": 1534097062,
   "date-297214143": 1534273904,
@@ -13073,10 +13078,6 @@
   "duration-direct-https://bsufiles.drhx.ru/streams/2602597096.mp4--hash": "15207134782",
   "duration-direct-https://bsufiles.drhx.ru/streams/2895051612.mp4": 25229,
   "duration-direct-https://bsufiles.drhx.ru/streams/2895051612.mp4--hash": "23782017992",
-  "duration-direct-https://bsufiles.drhx.ru/streams/2911196560.mp4": 10871,
-  "duration-direct-https://bsufiles.drhx.ru/streams/2911196560.mp4--hash": "10294549987",
-  "duration-direct-https://bsufiles.drhx.ru/streams/2911276863.mp4": 15421,
-  "duration-direct-https://bsufiles.drhx.ru/streams/2911276863.mp4--hash": "14487135657",
   "duration-direct-https://bsufiles.drhx.ru/streams/2932196997.mp4": 29472,
   "duration-direct-https://bsufiles.drhx.ru/streams/2932196997.mp4--hash": "28217638718",
   "duration-direct-https://bsufiles.drhx.ru/streams/2940230131.mp4": 26611,
@@ -13101,6 +13102,8 @@
   "duration-direct-https://bsufiles.drhx.ru/streams/2956597588.mp4--hash": "18202566949",
   "duration-direct-https://bsufiles.drhx.ru/streams/2957553652.mp4": 18293,
   "duration-direct-https://bsufiles.drhx.ru/streams/2957553652.mp4--hash": "16869626418",
+  "duration-direct-https://bsufiles.drhx.ru/streams/2958451746.mp4": 14511,
+  "duration-direct-https://bsufiles.drhx.ru/streams/2958451746.mp4--hash": "13636805167",
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4": 16548,
   "duration-direct-https://bsufiles.drhx.ru/streams/443118072.mp4--hash": "8859662541",
   "duration-direct-https://bsufiles.drhx.ru/streams/503413959.mp4": 18857,
@@ -15017,6 +15020,7 @@
   "duration-twitch-2955551385": 11042,
   "duration-twitch-2956597588": 19215,
   "duration-twitch-2957553652": 18303,
+  "duration-twitch-2958451746": 14518,
   "duration-twitch-295925948": 18044,
   "duration-twitch-296361246": 13522,
   "duration-twitch-297214143": 18605,
@@ -20366,6 +20370,7 @@
   "messages-2955551385": 13767,
   "messages-2956597588": 8961,
   "messages-2957553652": 15787,
+  "messages-2958451746": 8701,
   "messages-295925948": 14021,
   "messages-296361246": 14567,
   "messages-297214143": 16100,
