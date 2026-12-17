@@ -19934,5 +19934,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2958451746.torrent",
     "games": ["single-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2958451746.ass"
+  },
+  "2961140607": {
+    "abs_start": 0, "abs_end": 17391, "duration": 17391, "chat_messages": 7156, "chat_users": 945,
+    "name": "Grand Theft Auto VI #15",
+    "date": "2026-12-17",
+    "direct": "https://bsufiles.drhx.ru/streams/2961140607.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2961140607.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2961140607.torrent",
+    "games": ["gta-6"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2961140607.ass"
   }
 }
