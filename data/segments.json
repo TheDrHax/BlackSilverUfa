@@ -18190,9 +18190,9 @@
   },
   "2692371042": {
     "youtube": "5GHlwoM52xk", "abs_start": 0, "abs_end": 20057, "duration": 20057, "chat_messages": 16147, "chat_users": 1841,
-    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #6 / The Shattered Mind of Lucas Hayes (демо) / The Milgram Experiment (демо) / Uncanny Tales: The Watcher - Демо / The Strange Lights / Crabmeat (демо) / Perceptum (демо) / Escape From Yandere / Floor 13 / Unusual Tales: Deep Below",
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #6 / The Shattered Mind of Lucas Hayes (демо) / The Milgram Experiment (демо) / Uncanny Tales: The Watcher - Демо / The Strange Lights / Crabmeat (демо) / Perceptum - Демо 1 / Escape From Yandere / Floor 13 / Unusual Tales: Deep Below",
     "date": "2026-02-08",
-    "games": ["horrors-2026", "first-2026", "uncanny-tales-tw", "single-2026"],
+    "games": ["horrors-2026", "first-2026", "uncanny-tales-tw", "single-2026", "perceptum"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2692371042.ass"
   },
   "2695726320": {
@@ -19939,5 +19939,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2961140607.torrent",
     "games": ["gta-6"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2961140607.ass"
+  },
+  "2966720944": {
+    "abs_start": 0, "abs_end": 18344, "duration": 18344, "chat_messages": 13797, "chat_users": 1645,
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #51 / Playrooms #5 / Fear Not: Christmas Night / Perceptum - Демо 2 / Deliverance",
+    "date": "2026-12-23",
+    "direct": "https://bsufiles.drhx.ru/streams/2966720944.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2966720944.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2966720944.torrent",
+    "games": ["horrors-2026", "playrooms", "single-2026", "perceptum", "first-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2966720944.ass"
   }
 }
