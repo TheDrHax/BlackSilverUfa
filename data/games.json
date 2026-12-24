@@ -9709,6 +9709,10 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "Deliverance", "start": 15795 }
+      ] },
+      { "segment": "2967643168", "subrefs": [
+        { "name": "Feierabend", "start": 1711 },
+        { "name": "Discharge Pending", "start": 11676 }
       ] }
     ]
   },
@@ -10663,6 +10667,10 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "Fear Not: Christmas Night", "start": 6257 }
+      ] },
+      { "segment": "2967643168", "subrefs": [
+        { "name": "Santa's Escape", "start": 7040 },
+        { "name": "The Last Elevator", "start": 11198 }
       ] }
     ]
   },
@@ -18921,6 +18929,9 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "51" }
+      ] },
+      { "segment": "2967643168", "subrefs": [
+        { "name": "52" }
       ] }
     ]
   },

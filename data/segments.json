@@ -19947,5 +19947,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2966720944.torrent",
     "games": ["horrors-2026", "playrooms", "single-2026", "perceptum", "first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2966720944.ass"
+  },
+  "2967643168": {
+    "abs_start": 0, "abs_end": 19883, "duration": 19883, "chat_messages": 17066, "chat_users": 1721,
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #52 / Feierabend / Santa's Escape / The Last Elevator / Discharge Pending",
+    "date": "2026-12-24",
+    "direct": "https://bsufiles.drhx.ru/streams/2967643168.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2967643168.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2967643168.torrent",
+    "games": ["horrors-2026", "first-2026", "single-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2967643168.ass"
   }
 }
