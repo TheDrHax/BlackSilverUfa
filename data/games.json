@@ -9709,10 +9709,6 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "Deliverance", "start": 15795 }
-      ] },
-      { "segment": "2967643168", "subrefs": [
-        { "name": "Feierabend", "start": 1711 },
-        { "name": "Discharge Pending", "start": 11676 }
       ] }
     ]
   },
@@ -22640,6 +22636,32 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "Демо 2", "start": 12175 }
+      ] }
+    ]
+  },
+  {
+    "name": "Feierabend",
+    "category": "ongoing",
+    "id": "feierabend",
+    "streams": [
+      { "segment": "2967643168", "subrefs": [
+        { "name": "1", "start": 1711 }
+      ] },
+      { "segment": "2968417259", "subrefs": [
+        { "name": "2", "start": 2333 }
+      ] }
+    ]
+  },
+  {
+    "name": "Discharge Pending",
+    "category": "finished",
+    "id": "discharge-pending",
+    "streams": [
+      { "segment": "2967643168", "subrefs": [
+        { "name": "1", "start": 11676 }
+      ] },
+      { "segment": "2968417259", "subrefs": [
+        { "name": "2", "start": 12320 }
       ] }
     ]
   }

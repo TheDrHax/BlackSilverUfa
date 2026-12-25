@@ -19950,10 +19950,20 @@
   },
   "2967643168": {
     "youtube": "CogFMh0olzI", "abs_start": 0, "abs_end": 19884, "duration": 19884, "chat_messages": 17066, "chat_users": 1721,
-    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #52 / Feierabend / Santa's Escape / The Last Elevator / Discharge Pending",
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #52 / Feierabend #1 / Santa's Escape / The Last Elevator / Discharge Pending #1",
     "date": "2026-12-24",
     "torrent": "https://bsufiles.drhx.ru/streams/2967643168.torrent",
-    "games": ["horrors-2026", "first-2026", "single-2026"],
+    "games": ["horrors-2026", "feierabend", "single-2026", "discharge-pending"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2967643168.ass"
+  },
+  "2968417259": {
+    "abs_start": 0, "abs_end": 15874, "duration": 15874, "chat_messages": 11356, "chat_users": 1419,
+    "name": "Feierabend #2 / Discharge Pending #2",
+    "date": "2026-12-25",
+    "direct": "https://bsufiles.drhx.ru/streams/2968417259.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2968417259.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2968417259.torrent",
+    "games": ["feierabend", "discharge-pending"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2968417259.ass"
   }
 }
