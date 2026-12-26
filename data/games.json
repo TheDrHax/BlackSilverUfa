@@ -22599,7 +22599,7 @@
   },
   {
     "name": "True Fear: Forsaken Souls - Part 2",
-    "category": "ongoing",
+    "category": "finished",
     "id": "true-fear-fs2",
     "streams": [
       { "segment": "2903187604", "subrefs": [
@@ -22607,6 +22607,9 @@
       ] },
       { "segment": "2943218930", "subrefs": [
         { "name": "2", "start": 2926 }
+      ] },
+      { "segment": "2969264448", "subrefs": [
+        { "name": "3", "start": 652 }
       ] }
     ]
   },

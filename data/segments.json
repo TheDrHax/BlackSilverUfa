@@ -19618,7 +19618,6 @@
     "youtube": "376hUZDHHA0", "vk": "-28387068_456251298", "abs_start": 0, "abs_end": 23749, "duration": 23749, "chat_messages": 11040, "chat_users": 1479,
     "name": "Stygian: Outer Gods - Релиз / Remothered: Red Nun's Legacy #1",
     "date": "2026-10-27",
-    "torrent": "https://bsufiles.drhx.ru/streams/2912091872.torrent",
     "games": ["stygian", "remothered-rnl"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2912091872.ass"
   },
@@ -19963,5 +19962,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2968417259.torrent",
     "games": ["feierabend", "discharge-pending"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2968417259.ass"
+  },
+  "2969264448": {
+    "abs_start": 0, "abs_end": 16370, "duration": 16370, "chat_messages": 11480, "chat_users": 1141,
+    "name": "True Fear: Forsaken Souls - Part 2 #3",
+    "date": "2026-12-26",
+    "direct": "https://bsufiles.drhx.ru/streams/2969264448.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2969264448.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2969264448.torrent",
+    "games": ["true-fear-fs2"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2969264448.ass"
   }
 }
