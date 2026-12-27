@@ -39,12 +39,24 @@ def iterate_packets(container: InputContainer, start: float, end = -1.0, key=Fal
         yield packet
 
 
+def iter_side_data(frame):
+    side_data = frame.side_data
+
+    for item in side_data:
+        if hasattr(item, 'type'):
+            yield item  # PyAV < 18: iteration yields SideData objects
+        else:
+            # PyAV >= 18: iteration yields Type keys; take every entry.
+            yield from side_data[:]
+            return
+
+
 def extract_time(container: InputContainer, timestamp: float):
     for packet in iterate_packets(container, timestamp):
         for frame in packet.decode():
             at = None
 
-            for sd in frame.side_data:
+            for sd in iter_side_data(frame):
                 if sd.type.name != 'SEI_UNREGISTERED':
                     continue
 
