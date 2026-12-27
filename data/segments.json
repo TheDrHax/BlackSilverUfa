@@ -13614,9 +13614,9 @@
   },
   "1954044542": {
     "youtube": "2rTVZ3A3Ag0", "abs_start": 0, "abs_end": 23313, "duration": 23313, "chat_messages": 18135, "chat_users": 2117,
-    "name": "Tatari: The Arrival (демо) / CHORDOSIS: Episode 1 / Cannibals / Hello Engineer #2",
+    "name": "Tatari: The Arrival (демо) / Chordosis - Демо / Cannibals / Hello Engineer #2",
     "date": "2023-10-18",
-    "games": ["single-2023", "first-2023", "hello-engineer"],
+    "games": ["single-2023", "chordosis", "first-2023", "hello-engineer"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2023/master/v1954044542.ass"
   },
   "1954787771": {
@@ -19969,5 +19969,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2969264448.torrent",
     "games": ["true-fear-fs2"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2969264448.ass"
+  },
+  "2970201758": {
+    "abs_start": 0, "abs_end": 16434, "duration": 16434, "chat_messages": 10083, "chat_users": 1292,
+    "name": "Chordosis #1",
+    "date": "2026-12-27",
+    "direct": "https://bsufiles.drhx.ru/streams/2970201758.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2970201758.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2970201758.torrent",
+    "games": ["chordosis"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2970201758+0.ass"
   }
 }

@@ -5206,8 +5206,7 @@
         { "name": "The Black Within (демо)", "start": 18690 }
       ] },
       { "segment": "1954044542", "subrefs": [
-        { "name": "Tatari: The Arrival (демо)", "start": 2151 },
-        { "name": "CHORDOSIS: Episode 1", "start": 5038 }
+        { "name": "Tatari: The Arrival (демо)", "start": 2151 }
       ] },
       { "segment": "1957481459", "subrefs": [
         { "name": "TELEFORUM", "start": 13838 }
@@ -22665,6 +22664,19 @@
       ] },
       { "segment": "2968417259", "subrefs": [
         { "name": "2", "start": 12320 }
+      ] }
+    ]
+  },
+  {
+    "name": "Chordosis",
+    "category": "ongoing",
+    "id": "chordosis",
+    "streams": [
+      { "segment": "1954044542", "subrefs": [
+        { "name": "Демо", "start": 5038 }
+      ] },
+      { "segment": "2970201758", "subrefs": [
+        { "name": "1", "start": 3233 }
       ] }
     ]
   }
