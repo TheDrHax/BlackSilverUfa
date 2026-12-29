@@ -1,4 +1,4 @@
-"""Usage: tc_to_refs [--ввх] [<stream>]"""
+"""Usage: tc_to_refs [--ввх] [--кооп] [<stream>]"""
 
 import requests
 
@@ -142,6 +142,10 @@ def main(argv=None):
     if args['--ввх']:
         name = f'Вечер Всратых Хорроров (ВВХ) {datetime.now().year}'
         chapters.add(Timecode('0:00', name=name))
+    
+    if args['--кооп']:
+        GROUPS[''] = 'co-op'
+        del GROUPS['пройдено']
 
     ref_map = sort_chapters(chapters)
 
