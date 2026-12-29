@@ -82,6 +82,11 @@
         "name": "chats-2026",
         "pull": "https://github.com/BlackSilverUfa/chats-2026.git",
         "push": "git@github.com:BlackSilverUfa/chats-2026.git"
+      },
+      {
+        "name": "chats-2027",
+        "pull": "https://github.com/BlackSilverUfa/chats-2027.git",
+        "push": "git@github.com:BlackSilverUfa/chats-2027.git"
       }
     ],
     "mounts": {
@@ -163,6 +168,11 @@
         "remote": "chats-2026",
         "branch": "master",
         "prefix": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master"
+      },
+      "$PREFIX/chats/2027": {
+        "remote": "chats-2027",
+        "branch": "master",
+        "prefix": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2027/master"
       }
     }
   },
