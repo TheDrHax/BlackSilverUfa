@@ -51,8 +51,8 @@ def iter_side_data(frame):
             return
 
 
-def extract_time(container: InputContainer, timestamp: float):
-    for packet in iterate_packets(container, timestamp):
+def extract_time(container: InputContainer, timestamp: float, limit = -1.0):
+    for packet in iterate_packets(container, timestamp, timestamp + limit):
         for frame in packet.decode():
             at = None
 
@@ -131,8 +131,11 @@ def get_source_cuts(container: InputContainer) -> Timecodes:
     video = container.streams.video[0]
     duration = video.duration * video.time_base
 
-    offset, date_start = extract_time(container, 0)
-    assert offset
+    offset, date_start = extract_time(container, 0, limit=60)
+
+    if offset is None:
+        container.close()
+        raise SystemExit('SEI not found in the first 60 seconds of the video')
 
     end = None
     i = 0
