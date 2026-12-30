@@ -9717,6 +9717,13 @@
       ] },
       { "segment": "2966720944", "subrefs": [
         { "name": "Deliverance", "start": 15795 }
+      ] },
+      { "segment": "2973071564", "subrefs": [
+        { "name": "Crossroads", "start": 1708 },
+        { "name": "Последняя метель", "start": 8528 },
+        { "name": "Shark Dentist (демо)", "start": 9236 },
+        { "name": "One Last Christmas", "start": 15662 },
+        { "name": "Sprout", "start": 15821 }
       ] }
     ]
   },
@@ -10675,6 +10682,11 @@
       { "segment": "2967643168", "subrefs": [
         { "name": "Santa's Escape", "start": 7040 },
         { "name": "The Last Elevator", "start": 11198 }
+      ] },
+      { "segment": "2973071564", "subrefs": [
+        { "name": "The Murder of Santa Claus", "start": 4226 },
+        { "name": "False Christmas", "start": 12298 },
+        { "name": "Рокот", "start": 14426 }
       ] }
     ]
   },
@@ -18936,6 +18948,9 @@
       ] },
       { "segment": "2967643168", "subrefs": [
         { "name": "52" }
+      ] },
+      { "segment": "2973071564", "subrefs": [
+        { "name": "53" }
       ] }
     ]
   },

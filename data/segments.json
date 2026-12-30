@@ -19632,7 +19632,6 @@
     "youtube": "a1DADLm9VuQ", "vk": "-28387068_456251300", "abs_start": 0, "abs_end": 32550, "duration": 32550, "chat_messages": 17291, "chat_users": 1869,
     "name": "Phantom Blade Zero",
     "date": "2026-10-29",
-    "torrent": "https://bsufiles.drhx.ru/streams/2913818251.torrent",
     "games": ["first-2026"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2913818251+0.ass"
   },
@@ -19985,5 +19984,15 @@
     "torrent": "https://bsufiles.drhx.ru/streams/2972089980.torrent",
     "games": ["feierabend", "co-op", "gartic-phone"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-generated/master/v2972089980+0.ass"
+  },
+  "2973071564": {
+    "abs_start": 0, "abs_end": 17809, "duration": 17809, "chat_messages": 14255, "chat_users": 1492,
+    "name": "Вечер Всратых Хорроров (ВВХ) 2026 #53 / Crossroads / The Murder of Santa Claus / Последняя метель / Shark Dentist (демо) / False Christmas / Рокот / One Last Christmas / Sprout",
+    "date": "2026-12-30",
+    "direct": "https://bsufiles.drhx.ru/streams/2973071564.mp4",
+    "hls": "https://bsufiles.drhx.ru/streams/2973071564.mp4/master.m3u8",
+    "torrent": "https://bsufiles.drhx.ru/streams/2973071564.torrent",
+    "games": ["horrors-2026", "first-2026", "single-2026"],
+    "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2973071564.ass"
   }
 }
