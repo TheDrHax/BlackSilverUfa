@@ -103,10 +103,10 @@ def create_game(name, id, category='other', type=None) -> Game:
         return game
 
 
-INTRO_CORRECTION = {
-    '.ts': -2,
-    '.mp4': 0,
-}
+def intro_correction(path: str) -> int:
+    if path.endswith('-h265.mp4'):
+        return 0
+    return -2
 
 
 def find_intro(vod: str) -> Union[Timecode, None]:
@@ -116,8 +116,7 @@ def find_intro(vod: str) -> Union[Timecode, None]:
     offset, score = find_offset(clip_intro, clip_vod, end=900, min_score=10, ar=1000)
 
     if score > 0:
-        correction = INTRO_CORRECTION.get(os.path.splitext(path)[1], 0)
-        return Timecode(round(offset + correction), name='Интро')
+        return Timecode(round(offset + intro_correction(path)), name='Интро')
 
 
 def create_timecodes(vod: str, timeline: Timecodes) -> None:
