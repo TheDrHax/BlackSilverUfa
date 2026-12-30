@@ -135,7 +135,7 @@ def get_source_cuts(container: InputContainer) -> Timecodes:
 
     if offset is None:
         container.close()
-        raise SystemExit('SEI not found in the first 60 seconds of the video')
+        raise Exception('SEI not found in the first 60 seconds of the video')
 
     end = None
     i = 0
