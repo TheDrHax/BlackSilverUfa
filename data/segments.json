@@ -19995,12 +19995,12 @@
   },
   "2974063565": {
     "abs_start": 0, "abs_end": 11056, "duration": 11056, "chat_messages": 12939, "chat_users": 1536,
-    "name": "",
+    "name": "Новый год 2027",
     "date": "2026-12-31",
     "direct": "https://bsufiles.drhx.ru/streams/2974063565.mp4",
     "hls": "https://bsufiles.drhx.ru/streams/2974063565.mp4/master.m3u8",
     "torrent": "https://bsufiles.drhx.ru/streams/2974063565.torrent",
-    "games": [],
+    "games": ["other"],
     "subtitles": "https://raw.githubusercontent.com/BlackSilverUfa/chats-2026/master/v2974063565.ass"
   }
 }
