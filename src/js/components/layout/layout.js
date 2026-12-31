@@ -9,6 +9,7 @@ import config from '../../../../config/config.json';
 import Matomo from '../../matomo';
 import DonateToast from '../../pages/donate-page/donate-toast';
 import BirthdayToast from '../../pages/donate-page/birthday-toast';
+import NewYearToast from '../../pages/donate-page/new-year-toast';
 
 const Layout = ({
   className,
@@ -51,6 +52,7 @@ const Layout = ({
         <ToastContainer position="bottom-start" className="position-fixed p-3">
           <DonateToast />
           <BirthdayToast />
+          <NewYearToast />
         </ToastContainer>
       </Container>
       {withFooter && <Footer />}
